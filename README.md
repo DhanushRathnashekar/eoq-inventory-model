@@ -2,6 +2,8 @@
 
 A Python model that calculates Economic Order Quantity, total annual inventory cost, safety stock and reorder points for 20 high-value SKUs, using real purchase prices from a beverage distributor dataset.
 
+*Completed as an assigned analysis task during my volunteer Supply Chain Analyst role at Community Dreams Foundation (Oct 2025 – Oct 2026).*
+
 Part of my supply chain analytics portfolio. It uses the same distributor data family as my [vendor performance warehouse](https://github.com/DhanushRathnashekar/vendor-performance-warehouse).
 
 > **Read this first: demand is assumed.** Unit costs are real, but annual demand (500 units per SKU), ordering cost, lead time and demand variability are illustrative assumptions. The model shows the method, not a recommendation for these products. Replacing the assumptions with real per-SKU demand is the next step (see below).
@@ -35,7 +37,7 @@ Part of my supply chain analytics portfolio. It uses the same distributor data f
 - EOQ falls as unit cost rises: the $11,111 Glen Grant 50 Yr Scotch has an EOQ of 4.7 units, because holding an expensive bottle costs more than placing another order.
 - Safety stock (8.7 units) and reorder point (18.3 units) are the same for every SKU, which is a direct result of the uniform demand assumption. This is why real per-SKU demand matters.
 
-Full results are in `EOQ_Optimization_Results.csv`. Built as a deliverable for my volunteer analyst role at Community Dreams Foundation.
+Full results are in `EOQ_Optimization_Results.csv`. 
 
 ## Next steps
 
